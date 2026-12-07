@@ -1,0 +1,1 @@
+(globalThis.utooChunk_ant_design_pro||(globalThis.utooChunk_ant_design_pro=[])).push(["object"==typeof document?document.currentScript:void 0,49085,t=>{"use strict";var o=t.i(91398),e=t.i(88482),n=t.i(35898);t.s(["default",0,function(){let{search:t,hash:u}=(0,n._)();return(0,o.jsx)(n.J,{replace:!0,to:{pathname:e.Q,search:t,hash:u}})}])}]);
