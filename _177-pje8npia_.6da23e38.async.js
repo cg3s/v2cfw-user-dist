@@ -1,0 +1,97 @@
+(()=>{"use strict";(globalThis.utooChunk_ant_design_pro||(globalThis.utooChunk_ant_design_pro=[])).push(["object"==typeof document?document.currentScript:void 0,68074,e=>{var t=e.i(18406);e.s(["f",()=>t.f])},87870,e=>{var t=e.i(91398),a=e.i(6555),s=e.i(44670),i=e.i(93481),i=i,r=e.i(91788),n={icon:{tag:"svg",attrs:{viewBox:"64 64 896 896",focusable:"false"},children:[{tag:"path",attrs:{d:"M931.4 498.9L94.9 79.5c-3.4-1.7-7.3-2.1-11-1.2a15.99 15.99 0 00-11.7 19.3l86.2 352.2c1.3 5.3 5.2 9.6 10.4 11.3l147.7 50.7-147.6 50.7c-5.2 1.8-9.1 6-10.3 11.3L72.2 926.5c-.9 3.7-.5 7.6 1.2 10.9 3.9 7.9 13.5 11.1 21.5 7.2l836.5-417c3.1-1.5 5.6-4.1 7.2-7.1 3.9-8 .7-17.6-7.2-21.6zM170.8 826.3l50.3-205.6 295.2-101.3c2.3-.8 4.2-2.6 5-5 1.4-4.2-.8-8.7-5-10.2L221.1 403 171 198.2l628 314.9-628.2 313.2z"}}]},name:"send",theme:"outlined"},l=e.i(87027);function o(){return(o=Object.assign.bind()).apply(this,arguments)}let c=r.forwardRef((e,t)=>r.createElement(l.f,o({},e,{ref:t,icon:n})));var d=e.i(51985),f=e.i(35898),u=e.i(79908),p=e.i(96643),g=e.i(97591),x=e.i(68074),m=e.i(13367),h=e.i(8267),b=e.i(195),j=e.i(46601),k=e.i(53944),v=e.i(43330),y=e.i(60370),w=e.i(27170),M=e.i(94834),N=e.i(90015),z=e.i(2078),T=e.i(12047),A=e.i(82094),C=e.i(9670),$=e.i(27830),_=e.i(94361);let R=(0,$.o)(({token:e,isDarkMode:t,css:a})=>{let s=t?_.A.border:_.v.border,i=t?_.A.surface1:_.v.surface1;return{shell:a`
+      display: flex;
+      flex-direction: column;
+      height: 100dvh;
+      max-width: 960px;
+      margin-inline: auto;
+      background: ${t?_.A.canvas:_.v.canvas};
+    `,header:a`
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 20px;
+      background: linear-gradient(
+        135deg,
+        #1e3a8a 0%,
+        #3b5bff 60%,
+        #4f46e5 100%
+      );
+      color: #f8f9fa;
+      flex-shrink: 0;
+
+      .ant-typography {
+        color: #f8f9fa;
+      }
+    `,headerTipBtn:a`
+      color: #f8f9fa !important;
+      border-color: rgba(255, 255, 255, 0.28) !important;
+      background: rgba(255, 255, 255, 0.12) !important;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.22) !important;
+      }
+    `,chatArea:a`
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      padding: 20px 20px 24px;
+      background: ${t?"radial-gradient(65% 45% at 20% 0%, rgba(79, 110, 247, 0.08), transparent 70%)":"radial-gradient(65% 45% at 20% 0%, rgba(59, 91, 255, 0.045), transparent 70%)"};
+    `,chatItemRight:a`
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      margin-block: 12px;
+    `,chatItemLeft:a`
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-block: 12px;
+    `,timestamp:a`
+      margin-bottom: 5px;
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+      color: ${e.colorTextTertiary};
+    `,bubbleLeft:a`
+      max-width: min(82%, 560px);
+      padding: 10px 15px;
+      border-radius: 16px 16px 16px 4px;
+      border: 1px solid ${s};
+      background: ${i};
+      color: ${e.colorText};
+      font-size: 14px;
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+      box-shadow: ${t?"0 4px 16px rgba(0, 0, 0, 0.35)":"0 2px 10px rgba(15, 23, 42, 0.05)"};
+
+      a {
+        color: ${e.colorPrimary};
+        text-decoration: underline;
+      }
+    `,bubbleRight:a`
+      max-width: min(82%, 560px);
+      padding: 10px 15px;
+      border-radius: 16px 16px 4px 16px;
+      background: linear-gradient(135deg, #3b5bff 0%, #4f6ef7 100%);
+      color: #ffffff;
+      font-size: 14px;
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+      box-shadow: 0 6px 18px -6px rgba(59, 91, 255, 0.45);
+
+      a {
+        color: #e0e7ff;
+        text-decoration: underline;
+      }
+    `,composer:a`
+      flex-shrink: 0;
+      padding: 12px 16px 14px;
+      border-top: 1px solid ${s};
+      background: ${i};
+    `,attachmentTray:a`
+      margin-bottom: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid ${s};
+      background: ${t?_.A.surface2:_.v.surface2};
+    `}}),{Text:S}=y.f,L=/^https:\/\/ibb\.co\/[A-Za-z0-9]+(?:,https:\/\/ibb\.co\/[A-Za-z0-9]+){1,2}$/,I=({ticketId:e})=>{let[a,n]=(0,r.useState)(),[l,o]=(0,r.useState)(0),y=(0,r.useRef)(0),$=(0,r.useRef)(void 0),_=(0,r.useRef)(!1),[I,D]=(0,r.useState)(""),[E,B]=(0,r.useState)(!1),F=(0,r.useRef)(!1),[Y,H]=(0,r.useState)([]),[U,V]=(0,r.useState)(!1),[P,W]=(0,r.useState)(!1),{initialState:Z}=(0,f.s)("@@initialState"),{styles:G}=R(),J=(0,f.R)(),{message:O}=p.f.useApp(),q=(0,A.G)(J.locale),K=(0,N.z)(Y),Q=Number.isSafeInteger(e)&&e>0,X=a?.revision===l?a:void 0,ee=Q?X?.status??"loading":"missing",et=a?.snapshot?.ticket,ea=Array.isArray(et?.message)?et.message:[],es=X?.status==="ready"&&X.snapshot?.open===!0,ei=()=>{y.current+=1,o(y.current)},er=(0,N.v)(Y,H,3,"picture-card"),en=er.disabled||!es||E;(0,r.useEffect)(()=>(_.current=!0,()=>{_.current=!1}),[]),(0,r.useEffect)(()=>{let t;if(!Q)return;let a=!0,s=()=>a&&y.current===l,i=async()=>{if(s())try{let{data:t}=await (0,T.A)({id:e});if(!s())return;let a=(0,C.f)(t?.status);if(!t||void 0!==t.id&&Number(t.id)!==e||void 0===a){$.current=void 0,n({revision:l,status:"missing"});return}let i=$.current,r=i?.open===!1&&0===a?i:{ticket:t,open:0===a};$.current=r,n({revision:l,status:"ready",snapshot:r})}catch(t){if(!s())return;let e=t?.response?.status;void 0===e||408===e||429===e||e>=500||($.current=void 0),n({revision:l,status:404===e?"missing":"error",snapshot:$.current})}finally{s()&&$.current?.open&&(t=window.setTimeout(i,5e3))}};return i(),()=>{a=!1,window.clearTimeout(t)}},[l,e,Q]),(0,r.useEffect)(()=>{let e;(e=document.getElementById("chat"))&&(e.scrollTop=e.scrollHeight)},[ea.length]);let el=async()=>{if(F.current||!es||!K)return;let t=(0,N.V)(Y),a=(I.trim()?[I,...t]:t).join(" ");if(a){F.current=!0,B(!0);try{let t=await (0,T.J)({id:e,message:a});if(!_.current)return;if(!t.data)return void O.error(J.formatMessage({id:"v2cfw.ticket.replyFailed",defaultMessage:"回复发送失败，请重试。"}));D(""),H([]),V(!1),$.current&&ei()}catch{}finally{F.current=!1,_.current&&B(!1)}}};return(0,t.jsxs)("div",{className:G.shell,children:[(0,t.jsxs)("header",{className:G.header,children:[(0,t.jsxs)(b.f,{align:"center",gap:12,className:"min-w-0",children:[(0,t.jsx)(g.f,{src:window?.settings?.avatar_url,size:38,className:"shrink-0",children:(window?.settings?.title||"V")[0]}),(0,t.jsxs)("div",{className:"min-w-0",children:[(0,t.jsxs)(b.f,{align:"center",gap:8,wrap:"wrap",children:[(0,t.jsx)(S,{strong:!0,className:"truncate text-[15px]",children:et?.subject||window?.settings?.title||"V2CFW"}),(0,t.jsx)(S,{className:"text-xs opacity-90",children:J.formatMessage({id:"pages.ticketDetail.support",defaultMessage:"Support"})}),et&&(0,t.jsx)(v.f,{color:es?"success":"default",variant:"filled",className:"m-0 rounded-full text-[11px]",children:es?J.formatMessage({id:"component.ticketList.status.opening",defaultMessage:"开启中"}):J.formatMessage({id:"component.ticketList.status.closed",defaultMessage:"已关闭"})})]}),Z?.userCommConfig?.app_description&&(0,t.jsx)(S,{className:"block truncate text-xs opacity-80",children:Z.userCommConfig.app_description})]})]}),(0,t.jsx)(m.f,{size:"small",shape:"round",className:G.headerTipBtn,icon:(0,t.jsx)(s.f,{}),onClick:()=>W(!0),children:J.formatMessage({id:"pages.ticketDetail.ticketUseTip",defaultMessage:"工单使用须知"})})]}),(0,t.jsxs)("section",{id:"chat",className:G.chatArea,"aria-busy":"loading"===ee,children:[("error"===ee||"missing"===ee)&&(0,t.jsx)(u.f,{className:"sticky top-0 z-10 mb-4",type:"error"===ee?"error":"warning",showIcon:!0,title:J.formatMessage("error"===ee?{id:"pages.ticketDetail.loadError",defaultMessage:"Could not load this ticket."}:{id:"pages.ticketDetail.notFound",defaultMessage:"Ticket not found."}),action:Q&&(0,t.jsx)(m.f,{size:"small",onClick:ei,children:J.formatMessage({id:"v2cfw.retry",defaultMessage:"Retry"})})}),"loading"!==ee||et?et&&ea.map(e=>{var a;let s;return(0,t.jsxs)("div",{className:e.is_me?G.chatItemRight:G.chatItemLeft,children:[(0,t.jsx)("time",{className:G.timestamp,children:M.default.unix(e.created_at).format("YYYY/MM/DD HH:mm:ss")}),(0,t.jsx)("div",{className:e.is_me?G.bubbleRight:G.bubbleLeft,children:(a=e.message,s=0,[...Array.from(a.matchAll(/https?:\/\/[^\s<>"']+/g),e=>{let[i]=e,r=a.slice(s,e.index);s=e.index+i.length;let n=L.test(i)?i.split(","):[i],l=e.index;return[r,...n.flatMap(a=>{let s=(0,t.jsx)("a",{href:a,target:"_blank",rel:"noreferrer",children:a},l),i=l===e.index?[s]:[",",s];return l+=a.length+1,i})]}).flat(),a.slice(s)])})]},e.id)}):(0,t.jsx)("div",{className:"flex h-full items-center justify-center",children:(0,t.jsx)(k.f,{})})]}),(0,t.jsxs)("footer",{className:G.composer,children:[U&&(0,t.jsxs)("div",{className:G.attachmentTray,children:[(0,t.jsx)(w.f,{...er,disabled:en,children:(0,t.jsx)(m.f,{icon:(0,t.jsx)(d.f,{}),disabled:en||Y.length>=3,children:J.formatMessage({id:"pages.ticket.upload",defaultMessage:"上传"})})}),er.disabled&&(0,t.jsx)(S,{className:"mt-2 block text-xs",type:"secondary",children:J.formatMessage({id:"pages.ticket.uploadUnavailable",defaultMessage:"站点尚未配置图片上传，您仍可提交文字内容。"})})]}),(0,t.jsxs)(b.f,{gap:8,align:"center",children:[(0,t.jsx)(x.f,{count:Y.length,size:"small",children:(0,t.jsx)(m.f,{size:"large",icon:(0,t.jsx)(i.f,{}),disabled:!es||E,"aria-label":J.formatMessage({id:"pages.ticket.attachedImages",defaultMessage:"附图（限3张）"}),onClick:()=>V(e=>!e)})}),(0,t.jsx)(j.f,{size:"large",maxLength:156,disabled:!es||E||!K,placeholder:J.formatMessage({id:"pages.ticketDetail.reply.placeholder",defaultMessage:"仅可发送一条信息，请完整描述后再点发送"}),onChange:e=>{D(e.target.value)},onPressEnter:()=>void el(),value:I}),(0,t.jsx)(m.f,{type:"primary",size:"large",icon:(0,t.jsx)(c,{}),loading:E,disabled:!es||E||!K,onClick:()=>void el(),children:J.formatMessage({id:"pages.ticket.send",defaultMessage:"发送"})})]})]}),(0,t.jsx)(h.f,{title:J.formatMessage({id:"pages.ticketDetail.ticketUseTip",defaultMessage:"工单使用须知"}),placement:"top",size:"20rem",onClose:()=>W(!1),open:P,children:(0,t.jsx)(z.f,{fileName:`/docs/${q}/ticket_tip.md`})})]})};function D(){let{id:e}=(0,f.x)();return(0,t.jsx)(I,{ticketId:Number(e)},e)}e.s(["default",0,()=>(0,t.jsx)(a.f,{contentWidth:"Fluid",children:(0,t.jsx)(D,{})})],87870)},9670,e=>{e.s(["f",0,function(e){return 0===e||"0"===e?0:1===e||"1"===e?1:void 0}])}])})();
